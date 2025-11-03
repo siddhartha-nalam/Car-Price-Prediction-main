@@ -35,8 +35,8 @@ The dataset contains various features, including:
 ##  Installation & Setup
 ###  Clone the Repository
 ```sh
-git clone https://github.com/yourusername/car-price-prediction.git
-cd car-price-prediction
+git clone https://github.com/siddhartha-nalam/car-price-prediction-main.git
+cd car-price-prediction-main
 ```
 
 ###  Install Dependencies
